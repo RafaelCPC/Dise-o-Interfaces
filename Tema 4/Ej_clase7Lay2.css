@@ -5,7 +5,7 @@ body {
     display: flex;
     flex-direction: row;
     width: 100vw;
-    height: 745px;
+    height: 100vh;
 }
 #hijo1{
     background-color: #0e7c74;
