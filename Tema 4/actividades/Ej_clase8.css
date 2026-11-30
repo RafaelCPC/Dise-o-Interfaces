@@ -1,0 +1,7 @@
+form {
+    display: flex;
+    flex-direction: row;
+}
+#email{
+    flex-grow: 2;
+}
