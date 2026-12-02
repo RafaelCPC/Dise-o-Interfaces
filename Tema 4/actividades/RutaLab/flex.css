@@ -1,0 +1,101 @@
+/* Escribe aquí las propiedades Flexbox necesarias. */
+.cabecera{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hero {
+    display: flex;
+}
+.hero-arte{
+    flex-shrink: 0;
+}
+.encabezado-seccion{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.catalogo{
+    display: flex;
+    flex-grow: 1;
+    flex-wrap: wrap;
+    align-items:stretch;
+    justify-content: center;
+}
+
+.contenido {
+    display: flex;
+    flex-direction: column;
+}
+.contenido p{ 
+    flex-grow: 1;
+}
+.tarjeta{
+    flex-grow: 1;
+}
+.datos {
+    display: flex;
+    justify-content: space-between;
+}
+.beneficios {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.beneficio{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex: 1;
+}
+.destacado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.pie{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media (width < 900px) {
+    .cabecera {
+        flex-wrap: wrap;
+    }
+}
+@media (width < 600px) {
+    .cabecera{
+        display: flex;
+        flex-direction: column;
+    }
+    .logo{
+        align-self: flex-start;
+    }
+    .hero {
+        flex-direction: column;
+    }
+    .hero-arte {
+        flex-shrink: 1;
+    }
+    .encabezado-seccion{
+        flex-direction: column;
+        align-items:flex-start;
+    }
+    .beneficios{
+        flex-direction: column;
+    }
+    .destacado {
+        flex-direction: column;
+    }
+    .claro {
+        align-self: flex-start;
+    }
+    .pie{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .enlaces-pie{
+        flex-wrap: wrap;
+    }
+}

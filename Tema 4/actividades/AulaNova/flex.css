@@ -1,0 +1,55 @@
+/* Completa aquí las propiedades Flexbox. No modifiques index.html ni estilos.css. */
+.cabecera {
+    display: flex;
+    /* O justify-content: space-between en vez de lo de abajo*/
+}
+.menu{
+    display: flex;
+    flex-grow: 2;
+    justify-content: end;
+    align-items: center;
+}
+.presentacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.presentacion-ilustracion {
+    flex-shrink: 0;
+}
+.titulo-seccion {
+    display: flex;
+    justify-content: space-between;
+    /* El recuadro de 3 cursos disponibles sale estirado porque 
+    es el valor predefinido si no ponemos el align-items */
+    align-items: center;
+}
+.lista-cursos{
+    display: flex;
+    flex-wrap: wrap;
+}
+.curso {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.curso p {
+    /* Ponemos esto porque aunque en este caso no se note, 
+    si metemos mucho texto hacemos que todas las cartas tengan el mismo tamaño */
+    flex: 1;
+}
+.lista-ventajas{
+    display: flex;
+    flex-wrap: wrap;
+}
+.ventaja{
+    flex: 1;
+    display: flex;
+}
+.pie-pagina {
+    display: flex;
+    justify-content: space-between;
+}
+.enlaces-pie {
+    display: flex;
+}
