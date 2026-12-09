@@ -1,0 +1,39 @@
+body{
+    margin: 0px;
+}
+.grid-container{
+    display: inline-grid;
+    grid-template-columns: auto auto auto auto ;
+}
+
+.grid-container2{
+    background-color: coral;
+    border: 1px solid gray;
+    height: 500px;
+    display: grid;
+    /* grid-template-columns: auto 80px auto ; */
+    /* Para la cantidad de columnas: No se pone 3 o 4. Se pone cada columna y su dimensión */
+    /* Al poner auto 3 veces creamos 3 columnas y hacemos que se adapten al contenido */
+    /* Podemos poner también otros tamaños como píxeles */
+
+    /* grid-template-columns: repeat(3,auto); */
+    /* Es lo mismo que lo de poner 3 veces auto */
+
+    /* grid-template-columns: 1fr 2fr 1fr ; */
+    /* También podemos usar medidas relativas como fr (fraction) */
+
+    /* grid-template-rows: auto 100px auto 100px; */
+    /* Como el columns pero para filas. La fila se crea, pero si no tiene elementos se ve vacía */
+
+    grid-template-columns: auto 40px auto;
+    grid-template-rows: auto 100px auto;
+    justify-content: center;
+    /* Con el justify content el auto ya no quiere decir que se ocupa todo, sino que se adapta al contenido */
+}
+
+.grid-container2 div{
+    background-color: indianred;
+    border: 1px solid gray;
+    padding: 5px;
+    
+}
