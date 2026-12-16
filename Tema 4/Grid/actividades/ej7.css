@@ -1,0 +1,32 @@
+body {
+    margin: 0px;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#cont{
+    display: grid;
+    align-content: center;
+    width: 50vw;
+    height: 50vh; 
+    gap: 2px;
+    grid-template-columns: repeat(4,auto);
+    grid-template-rows: repeat(2,auto);
+    
+}
+div div {
+    background-color: lightsalmon;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+div:first-child{
+    grid-column: 1 / span 3;
+    grid-row: 1;
+}
+div:nth-child(2) {
+    grid-column: 4;
+    grid-row: 1 / span 2;
+}
